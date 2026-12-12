@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://tuckshomeloans.com/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tuckshomeloans.com/assets/tucker.jpg</image:loc>
+      <image:title>Tucker Dickherber, Mortgage Loan Officer, Key Mortgage Group</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tuckshomeloans.com/assets/natty-champs.jpg</image:loc>
+      <image:title>Tucker Dickherber with Grand View University, 2025 NAIA Football National Champions</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MVKbyoG7aiU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>From National Champion to Mortgage Professional: Tucker Dickherber's Winning Mindset</video:title>
+      <video:description>Tucker Dickherber, mortgage loan officer with Key Mortgage Group, on going from a national championship football team to helping home buyers in Iowa and Illinois.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/MVKbyoG7aiU</video:player_loc>
+      <video:duration>1211</video:duration>
+      <video:publication_date>2026-03-03T04:00:40-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tuckshomeloans.com/llms.txt</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
+  </url>
+</urlset>
